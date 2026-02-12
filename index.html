@@ -87,7 +87,8 @@
         for (let i = 0; i < d; i++) {
             // 万・億などの単位
             if (p1 === 0 && d - i > 0 && w > 0) {
-                kanji += keta[len + 1];
+            //   kanji += keta[len + 1];
+                kanji += keta[len];
             }
             if (p1 === 0) {
                 len--;
